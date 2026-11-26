@@ -1,5 +1,189 @@
 [
  {
+  "version": "1.0.49",
+  "date": "2026-11-25",
+  "ko": [
+   {
+    "type": "heading",
+    "text": "단어와 예문을 새로 짰어요"
+   },
+   {
+    "type": "item",
+    "text": "JLPT 급수마다 꼭 필요한 단어를 다시 골라 Day를 새로 구성했어요. (N5 830 · N4 800 · N3 1,480 · N2 2,020 · N1 2,310단어)"
+   },
+   {
+    "type": "item",
+    "text": "예문은 외우기 쉬운 짧은 문장으로 새로 썼고, 그 급수에 필요한 문법을 Day 순서대로 하나씩 넣었어요. Day를 진행할수록 단어와 문법을 함께 익히게 돼요."
+   },
+   {
+    "type": "item",
+    "text": "새 예문에 맞춰 음성도 새로 만들었어요."
+   },
+   {
+    "type": "item",
+    "text": "완료한 Day와 별은 그대로 남아 있어요."
+   },
+   {
+    "type": "heading",
+    "text": "📌 예문분석이 생겼어요"
+   },
+   {
+    "type": "item",
+    "text": "학습 카드의 '📌 예문분석'을 누르면 예문을 끊어 읽기, 문장 뼈대, 이 문장의 문법으로 풀어 보여 줘요."
+   },
+   {
+    "type": "item",
+    "text": "문법마다 접속 방법과 예문이 함께 나오고, 설명 속 한자에는 읽기가 달려 있어요."
+   },
+   {
+    "type": "item",
+    "text": "앞에서 10번 이상 본 문법은 '앞에서 본 문법'으로 접혀서 새 문법에 집중할 수 있어요."
+   },
+   {
+    "type": "item",
+    "text": "Day 1~5에서는 모든 단어, Day 6부터는 학습 단계마다 첫 단어를 무료로 볼 수 있어요."
+   },
+   {
+    "type": "heading",
+    "text": "카드에서 한자를 바로 봐요"
+   },
+   {
+    "type": "item",
+    "text": "학습 카드 단어의 한자(점선 밑줄)를 누르면 그 한자의 뜻과 읽기, 예시 단어가 나와요. 누른 한자부터 열려요."
+   },
+   {
+    "type": "item",
+    "text": "Day마다 첫 한자 단어는 무료로 볼 수 있어요."
+   },
+   {
+    "type": "heading",
+    "text": "학습 화면이 편해졌어요"
+   },
+   {
+    "type": "item",
+    "text": "다시 듣기는 뜻 오른쪽 끝 🎧 버튼으로 옮겼어요. 복습 문제에서도 같은 자리에 있어요."
+   },
+   {
+    "type": "item",
+    "text": "써보기 패드에 후리가나가 나와요. 떠올려 쓰기에서는 뜻 아래에 읽기만 보여 줘요."
+   },
+   {
+    "type": "item",
+    "text": "14일 복습 2단계는 1단계처럼 한자 읽기 문제로 나와요."
+   },
+   {
+    "type": "item",
+    "text": "普通形·助数詞 같은 문법 용어 이름을 한국어로 보여 줘요."
+   },
+   {
+    "type": "heading",
+    "text": "작은 개선"
+   },
+   {
+    "type": "item",
+    "text": "로그인하면 단어 만남 횟수('2回目')가 기기 사이에 이어져요."
+   },
+   {
+    "type": "item",
+    "text": "가나 결과 화면의 '이제 읽을 수 있는 단어' 음성을 새로 녹음했어요."
+   },
+   {
+    "type": "item",
+    "text": "음성을 받는 중인 Day를 열면 안내가 나와요. 다 받기 전에는 기기 음성으로 들려요."
+   }
+  ],
+  "en": [
+   {
+    "type": "heading",
+    "text": "New words and example sentences"
+   },
+   {
+    "type": "item",
+    "text": "We re-selected the essential words for each JLPT level and rebuilt every Day. (N5 830 · N4 800 · N3 1,480 · N2 2,020 · N1 2,310 words)"
+   },
+   {
+    "type": "item",
+    "text": "Example sentences are now short and easy to memorize, and each level's grammar is introduced one point at a time in Day order. As you move through the Days, you learn the grammar along with the words."
+   },
+   {
+    "type": "item",
+    "text": "The audio was remade for the new sentences."
+   },
+   {
+    "type": "item",
+    "text": "Your completed Days and stars stay as they were."
+   },
+   {
+    "type": "heading",
+    "text": "Meet 📌 Sentence Dive"
+   },
+   {
+    "type": "item",
+    "text": "Tap '📌 Sentence Dive' on a learning card to see the example broken into chunks, its core structure and the grammar in the sentence."
+   },
+   {
+    "type": "item",
+    "text": "Each grammar point comes with its formation and examples, and kanji in the explanations have readings."
+   },
+   {
+    "type": "item",
+    "text": "Grammar you've seen 10 or more times folds into 'Grammar you've seen', so you can focus on what's new."
+   },
+   {
+    "type": "item",
+    "text": "Free for every word in Days 1–5, and for the first word of each learning step from Day 6."
+   },
+   {
+    "type": "heading",
+    "text": "See kanji right on the card"
+   },
+   {
+    "type": "item",
+    "text": "Tap a kanji (dotted underline) in a learning card's word to see its meaning, readings and example words. It opens at the kanji you tapped."
+   },
+   {
+    "type": "item",
+    "text": "The first kanji word of each Day is free."
+   },
+   {
+    "type": "heading",
+    "text": "Easier study screens"
+   },
+   {
+    "type": "item",
+    "text": "Replay moved to the 🎧 button at the right end of the meaning, in review questions too."
+   },
+   {
+    "type": "item",
+    "text": "The writing pad shows furigana. In recall mode, only the reading appears under the meaning."
+   },
+   {
+    "type": "item",
+    "text": "Stage 2 of the 14-day review now uses kanji reading questions, like stage 1."
+   },
+   {
+    "type": "item",
+    "text": "Grammar term names such as 普通形 and 助数詞 now appear in English."
+   },
+   {
+    "type": "heading",
+    "text": "Small improvements"
+   },
+   {
+    "type": "item",
+    "text": "When signed in, word encounter counts ('2回目') carry over between devices."
+   },
+   {
+    "type": "item",
+    "text": "New audio for 'Words you can read now' on the kana result screen."
+   },
+   {
+    "type": "item",
+    "text": "Opening a Day whose audio is still downloading shows a note. Until it finishes, you'll hear your device's voice."
+   }
+  ]
+ },
+ {
   "version": "1.0.48",
   "date": "2026-11-11",
   "ko": [

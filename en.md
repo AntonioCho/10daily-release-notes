@@ -4,6 +4,35 @@
 
 What's new in each version of 10 Daily: JLPT Japanese Vocab. Newest first.
 
+## v1.0.49 · 2026-11-25
+
+**New words and example sentences**
+- We re-selected the essential words for each JLPT level and rebuilt every Day. (N5 830 · N4 800 · N3 1,480 · N2 2,020 · N1 2,310 words)
+- Example sentences are now short and easy to memorize, and each level's grammar is introduced one point at a time in Day order. As you move through the Days, you learn the grammar along with the words.
+- The audio was remade for the new sentences.
+- Your completed Days and stars stay as they were.
+
+**Meet 📌 Sentence Dive**
+- Tap '📌 Sentence Dive' on a learning card to see the example broken into chunks, its core structure and the grammar in the sentence.
+- Each grammar point comes with its formation and examples, and kanji in the explanations have readings.
+- Grammar you've seen 10 or more times folds into 'Grammar you've seen', so you can focus on what's new.
+- Free for every word in Days 1–5, and for the first word of each learning step from Day 6.
+
+**See kanji right on the card**
+- Tap a kanji (dotted underline) in a learning card's word to see its meaning, readings and example words. It opens at the kanji you tapped.
+- The first kanji word of each Day is free.
+
+**Easier study screens**
+- Replay moved to the 🎧 button at the right end of the meaning, in review questions too.
+- The writing pad shows furigana. In recall mode, only the reading appears under the meaning.
+- Stage 2 of the 14-day review now uses kanji reading questions, like stage 1.
+- Grammar term names such as 普通形 and 助数詞 now appear in English.
+
+**Small improvements**
+- When signed in, word encounter counts ('2回目') carry over between devices.
+- New audio for 'Words you can read now' on the kana result screen.
+- Opening a Day whose audio is still downloading shows a note. Until it finishes, you'll hear your device's voice.
+
 ## v1.0.48 · 2026-11-11
 
 **See how many times you've met a word**
