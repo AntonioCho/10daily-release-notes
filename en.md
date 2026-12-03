@@ -4,6 +4,45 @@
 
 What's new in each version of 10 Daily: JLPT Japanese Vocab. Newest first.
 
+## v1.0.50 · 2026-11-30
+
+**✍️ Watch the stroke order**
+- The big kanji in the JLPT Kanji sheet is drawn stroke by stroke. Tap the box to draw it again. The stroke count now appears next to the level (e.g. N5 · 9 strokes).
+- In Retrieval Practice, tap 'Show card' and the guide word on the pad is drawn once in stroke order. The 'Trace it' and 'Write it' pads in reviews do the same.
+- Tap 'Stroke order' at the top right of the pad to watch it again anytime. Start writing and the demo stroke steps aside right away.
+- Free for every word in Days 1–5, and for the first word of each step from Day 6.
+
+**📚 1,995 JLPT kanji**
+- We rebuilt the JLPT Kanji list to match the new word lists: 1,995 kanji, each with meanings, readings and example words.
+- Kanji with few example words in the lessons now include extra reference words.
+
+**▶️ Pick up where you left off**
+- If the app closes during step 1 or 2 of a lesson, reopen it within 24 hours and you'll see 'Pick up where you left off?'
+- Tap 'Continue' to restart from the beginning of the part where you stopped. It won't use energy again.
+
+**🎁 Days 1–5 are fully free**
+- While you study Days 1–5, Sentence Dive, Deep Study, kanji on cards, stroke order, and 'Today's Kanji' and 'Grammar in Today's Sentences' on the results screen are all free.
+- From Day 6, the first word of each study or review step is free (for kanji, the first word with kanji), and the results screen shows the first kanji and grammar point for free.
+
+**🎧 Always the voice actors' audio**
+- When you start a lesson, review, Retrieval Practice or the Listening Playlist, any missing audio downloads first. A device voice never reads in its place.
+- Day 1 audio for the Parts of Speech courses is built into the app, so you can listen right away.
+
+**🔤 Japanese in a Japanese font**
+- Japanese text now appears in a Japanese font everywhere, so kanji no longer take Korean or Chinese shapes.
+- On question screens with furigana, characters that sat slightly too high or low are now aligned.
+
+**💌 Premium codes & feedback event**
+- Redeem a code in Settings › Support › Redeem Premium Code.
+- Feedback event, Dec 3 (Thu) – Dec 9 (Wed): we'll gift a Lifetime Premium code to 10 people who send us thoughtful feedback. Join via Settings › Support › Send Feedback.
+
+**Small improvements**
+- Placing a block in a Sentence building review question no longer makes the sentence card grow and push the choices down.
+- Background music stops when you enter Retrieval Practice.
+- Fixed the next sentence's opening playing early, then restarting, in the Android Listening Playlist.
+- Fixed symbols appearing on the iOS Retrieval Practice pad and the Sentence Dive Premium notice not showing properly.
+- Fixed the large character covering the progress label on First Steps cards on small screens.
+
 ## v1.0.49 · 2026-11-25
 
 **New words and example sentences**

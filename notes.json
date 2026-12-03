@@ -1,5 +1,245 @@
 [
  {
+  "version": "1.0.50",
+  "date": "2026-11-30",
+  "ko": [
+   {
+    "type": "heading",
+    "text": "✍️ 획순을 그려 보여 줘요"
+   },
+   {
+    "type": "item",
+    "text": "JLPT 한자 시트의 큰 한자가 쓰는 순서대로 그려져요. 다 그린 뒤 박스를 누르면 다시 그리고, 급수 옆에 획수도 적었어요. (예: N5 · 9획)"
+   },
+   {
+    "type": "item",
+    "text": "떠올려 쓰기에서 '카드 보기'를 누르면 패드에 깔리는 본보기 단어를 쓰는 순서대로 한 번 그어 보여 줘요. 복습의 '따라 쓰기'·'떠올려 쓰기' 패드도 같아요."
+   },
+   {
+    "type": "item",
+    "text": "패드 오른쪽 위 '획순' 버튼으로 언제든 다시 볼 수 있어요. 시연 도중 패드에 쓰기 시작하면 시연 선은 바로 비켜 줘요."
+   },
+   {
+    "type": "item",
+    "text": "Day 1~5에서는 모든 단어, Day 6부터는 단계마다 첫 단어의 획순을 무료로 볼 수 있어요."
+   },
+   {
+    "type": "heading",
+    "text": "📚 JLPT 한자 1,995자"
+   },
+   {
+    "type": "item",
+    "text": "새 단어 목록에 맞춰 JLPT 한자를 다시 골라 1,995자가 되었어요. 한자마다 한국 훈음과 예시 단어가 있어요."
+   },
+   {
+    "type": "item",
+    "text": "학습 단어만으로는 예시가 적던 한자에 참고 단어를 더했어요."
+   },
+   {
+    "type": "heading",
+    "text": "▶️ 하던 학습을 이어서 해요"
+   },
+   {
+    "type": "item",
+    "text": "1·2단계 학습 도중 앱이 꺼져도, 24시간 안에 다시 켜면 '하던 학습을 이어서 할까요?'가 떠요."
+   },
+   {
+    "type": "item",
+    "text": "'이어서 하기'를 누르면 멈춘 구간의 처음부터 다시 시작해요. 에너지는 다시 쓰지 않아요."
+   },
+   {
+    "type": "heading",
+    "text": "🎁 Day 1~5는 모두 무료"
+   },
+   {
+    "type": "item",
+    "text": "Day 1~5를 학습하는 동안에는 예문분석, 심화학습, 카드의 한자, 획순, 결과 화면의 '오늘의 한자'와 '오늘 예문 속 문법'을 모두 무료로 볼 수 있어요."
+   },
+   {
+    "type": "item",
+    "text": "Day 6부터는 학습·복습 단계마다 첫 단어(한자는 처음 나오는 한자 단어), 결과 화면은 첫 한자와 첫 문법을 무료로 볼 수 있어요."
+   },
+   {
+    "type": "heading",
+    "text": "🎧 늘 성우 음성으로 들려줘요"
+   },
+   {
+    "type": "item",
+    "text": "학습·복습·떠올려 쓰기·청해를 시작할 때 필요한 음성이 없으면 먼저 받은 뒤 시작해요. 기기 음성으로 대신 읽지 않아요."
+   },
+   {
+    "type": "item",
+    "text": "품사별 코스의 Day 1 음성은 앱에 들어 있어 바로 들을 수 있어요."
+   },
+   {
+    "type": "heading",
+    "text": "🔤 일본어는 일본어 글꼴로"
+   },
+   {
+    "type": "item",
+    "text": "일본어 글자를 어디서든 일본어 글꼴로 보여 줘요. 한자가 한국·중국 글꼴 모양으로 보이던 곳이 없어졌어요."
+   },
+   {
+    "type": "item",
+    "text": "후리가나가 달린 문제 화면에서 글자가 위아래로 어긋나던 곳을 맞췄어요."
+   },
+   {
+    "type": "heading",
+    "text": "💌 프리미엄 코드 등록 · 피드백 이벤트"
+   },
+   {
+    "type": "item",
+    "text": "설정 › 고객지원 › 프리미엄 코드 등록에서 받은 코드를 등록할 수 있어요."
+   },
+   {
+    "type": "item",
+    "text": "12월 3일(목)~9일(수) 피드백 이벤트: 정성 어린 피드백을 보내 주신 10분께 평생 프리미엄 코드를 드려요. 참여는 설정 › 고객지원 › 피드백 보내기."
+   },
+   {
+    "type": "heading",
+    "text": "작은 개선"
+   },
+   {
+    "type": "item",
+    "text": "복습의 문장 완성 문제에서 블록을 놓아도 문장 카드가 커지지 않아 선택지가 밀리지 않아요."
+   },
+   {
+    "type": "item",
+    "text": "떠올려 쓰기에 들어가면 배경 음악이 멈춰요."
+   },
+   {
+    "type": "item",
+    "text": "안드로이드 청해에서 다음 문장 앞머리가 먼저 나왔다가 처음부터 다시 나오던 문제를 고쳤어요."
+   },
+   {
+    "type": "item",
+    "text": "iOS 떠올려 쓰기 패드에 기호가 나오던 문제, 예문분석의 프리미엄 안내가 제대로 나오지 않던 문제를 고쳤어요."
+   },
+   {
+    "type": "item",
+    "text": "작은 화면에서 첫걸음 카드의 큰 글자가 진행도를 덮던 문제를 고쳤어요."
+   }
+  ],
+  "en": [
+   {
+    "type": "heading",
+    "text": "✍️ Watch the stroke order"
+   },
+   {
+    "type": "item",
+    "text": "The big kanji in the JLPT Kanji sheet is drawn stroke by stroke. Tap the box to draw it again. The stroke count now appears next to the level (e.g. N5 · 9 strokes)."
+   },
+   {
+    "type": "item",
+    "text": "In Retrieval Practice, tap 'Show card' and the guide word on the pad is drawn once in stroke order. The 'Trace it' and 'Write it' pads in reviews do the same."
+   },
+   {
+    "type": "item",
+    "text": "Tap 'Stroke order' at the top right of the pad to watch it again anytime. Start writing and the demo stroke steps aside right away."
+   },
+   {
+    "type": "item",
+    "text": "Free for every word in Days 1–5, and for the first word of each step from Day 6."
+   },
+   {
+    "type": "heading",
+    "text": "📚 1,995 JLPT kanji"
+   },
+   {
+    "type": "item",
+    "text": "We rebuilt the JLPT Kanji list to match the new word lists: 1,995 kanji, each with meanings, readings and example words."
+   },
+   {
+    "type": "item",
+    "text": "Kanji with few example words in the lessons now include extra reference words."
+   },
+   {
+    "type": "heading",
+    "text": "▶️ Pick up where you left off"
+   },
+   {
+    "type": "item",
+    "text": "If the app closes during step 1 or 2 of a lesson, reopen it within 24 hours and you'll see 'Pick up where you left off?'"
+   },
+   {
+    "type": "item",
+    "text": "Tap 'Continue' to restart from the beginning of the part where you stopped. It won't use energy again."
+   },
+   {
+    "type": "heading",
+    "text": "🎁 Days 1–5 are fully free"
+   },
+   {
+    "type": "item",
+    "text": "While you study Days 1–5, Sentence Dive, Deep Study, kanji on cards, stroke order, and 'Today's Kanji' and 'Grammar in Today's Sentences' on the results screen are all free."
+   },
+   {
+    "type": "item",
+    "text": "From Day 6, the first word of each study or review step is free (for kanji, the first word with kanji), and the results screen shows the first kanji and grammar point for free."
+   },
+   {
+    "type": "heading",
+    "text": "🎧 Always the voice actors' audio"
+   },
+   {
+    "type": "item",
+    "text": "When you start a lesson, review, Retrieval Practice or the Listening Playlist, any missing audio downloads first. A device voice never reads in its place."
+   },
+   {
+    "type": "item",
+    "text": "Day 1 audio for the Parts of Speech courses is built into the app, so you can listen right away."
+   },
+   {
+    "type": "heading",
+    "text": "🔤 Japanese in a Japanese font"
+   },
+   {
+    "type": "item",
+    "text": "Japanese text now appears in a Japanese font everywhere, so kanji no longer take Korean or Chinese shapes."
+   },
+   {
+    "type": "item",
+    "text": "On question screens with furigana, characters that sat slightly too high or low are now aligned."
+   },
+   {
+    "type": "heading",
+    "text": "💌 Premium codes & feedback event"
+   },
+   {
+    "type": "item",
+    "text": "Redeem a code in Settings › Support › Redeem Premium Code."
+   },
+   {
+    "type": "item",
+    "text": "Feedback event, Dec 3 (Thu) – Dec 9 (Wed): we'll gift a Lifetime Premium code to 10 people who send us thoughtful feedback. Join via Settings › Support › Send Feedback."
+   },
+   {
+    "type": "heading",
+    "text": "Small improvements"
+   },
+   {
+    "type": "item",
+    "text": "Placing a block in a Sentence building review question no longer makes the sentence card grow and push the choices down."
+   },
+   {
+    "type": "item",
+    "text": "Background music stops when you enter Retrieval Practice."
+   },
+   {
+    "type": "item",
+    "text": "Fixed the next sentence's opening playing early, then restarting, in the Android Listening Playlist."
+   },
+   {
+    "type": "item",
+    "text": "Fixed symbols appearing on the iOS Retrieval Practice pad and the Sentence Dive Premium notice not showing properly."
+   },
+   {
+    "type": "item",
+    "text": "Fixed the large character covering the progress label on First Steps cards on small screens."
+   }
+  ]
+ },
+ {
   "version": "1.0.49",
   "date": "2026-11-25",
   "ko": [
